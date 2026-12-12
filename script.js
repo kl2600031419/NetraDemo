@@ -3,7 +3,7 @@
 // clock
 //========================
 
-function updateClock()
+function Clock()
 {
     const clock = document.getElementById("clock");
 
@@ -15,7 +15,7 @@ function updateClock()
 }
 
 updateClock();
-setInterval(updateClock, 1000);
+setInterval(Clock, 1000);
 // ================= PART 5: ROVER DATA =================
 // Sample data for six campus rovers. Distances are in kilometres.
 const rovers = [
