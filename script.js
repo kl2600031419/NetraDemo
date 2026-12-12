@@ -1,9 +1,8 @@
-
 //========================
 // clock
 //========================
 
-function Clock()
+function updateClock()
 {
     const clock = document.getElementById("clock");
 
@@ -15,7 +14,7 @@ function Clock()
 }
 
 updateClock();
-setInterval(Clock, 1000);
+setInterval(updateClock, 1000);
 // ================= PART 5: ROVER DATA =================
 // Sample data for six campus rovers. Distances are in kilometres.
 const rovers = [
@@ -93,5 +92,3 @@ function updateDashboard() {
 // Refresh table on every search input; initialize dashboard on page load.
 document.getElementById("rover-search").addEventListener("input", renderFleet);
 window.addEventListener("load", updateDashboard);
-
-
